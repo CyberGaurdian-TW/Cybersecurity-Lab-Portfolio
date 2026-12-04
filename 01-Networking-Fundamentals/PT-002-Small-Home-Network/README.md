@@ -1,4 +1,4 @@
-# PT-002 — Small Home Network Configuration & Security Analysis
+ PT-002 — Small Home Network Configuration & Security Analysis
 
 ## 01 — Lab Information
 
