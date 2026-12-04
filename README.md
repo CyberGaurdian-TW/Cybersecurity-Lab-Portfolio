@@ -36,17 +36,6 @@ Committed to professional growth, technological innovation and continuous improv
 - VirusTotal
 - CyberChef
 
-## Portfolio Directory
-
-| Category | Technical Focus |
-|---|---|
-| 01 - Networking Fundamentals | Network configuration and troubleshooting |
-| 02 - Log Analysis | Event analysis and correlation |
-| 03 - SOC Alert Triage | Security monitoring and threat detection |
-| 04 - Incident Response | Investigation and remediation |
-| 05 - Digital Forensics | Digital evidence and analysis |
-| 06 - Governance, Risk & Compliance | Risk management and security controls |
-| 07 - Security Engineering | Security architecture and infrastructure |
 
 ## Lab Documentation Standard
 
